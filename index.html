@@ -1,1225 +1,684 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Team Jatayu | Official Website</title>
-<link rel="stylesheet" href="style.css">
-
-<link rel="icon" href="icon.png" type="image/png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Team Jatayu | Electric ATV Racing Team of MAIT, New Delhi</title>
+  <meta name="description" content="Team Jatayu is the electric all-terrain vehicle racing team of Maharaja Agrasen Institute of Technology, New Delhi. ATVC 2026 Overall National Champions and India's Entry 33 at Baja Student Korea 2026.">
+  <meta name="theme-color" content="#0b0b0c">
+  <meta name="color-scheme" content="dark">
+  <link rel="canonical" href="https://teamjatayu.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Team Jatayu">
+  <meta property="og:title" content="Team Jatayu | Thrive till the end.">
+  <meta property="og:description" content="Electric ATV racing team of MAIT, New Delhi. ATVC 2026 Overall National Champions and India's Entry 33 at Baja Student Korea 2026.">
+  <meta property="og:url" content="https://teamjatayu.com/">
+  <meta property="og:image" content="https://teamjatayu.com/assets/brand/og-card.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Team Jatayu's car, draped in the Indian flag, at Baja Student Korea 2026.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/brand/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,800&family=Barlow:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="preload" as="image" href="assets/img/hero-flag-l.webp" imagesrcset="assets/img/hero-flag-s.webp 800w, assets/img/hero-flag-l.webp 1600w" imagesizes="(min-width: 900px) 62vw, 100vw" fetchpriority="high">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>document.documentElement.classList.add("js")</script>
+  <script src="assets/js/site.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SportsTeam",
+    "name": "Team Jatayu",
+    "url": "https://teamjatayu.com/",
+    "logo": "https://teamjatayu.com/assets/brand/icon-512.png",
+    "image": "https://teamjatayu.com/assets/brand/og-card.jpg",
+    "sport": "Off-road motorsport (Baja all-terrain vehicles)",
+    "slogan": "Thrive till the end.",
+    "foundingDate": "2012",
+    "email": "teamjatayumait@gmail.com",
+    "sameAs": ["https://www.instagram.com/teamjatayu/"],
+    "parentOrganization": {
+      "@type": "CollegeOrUniversity",
+      "name": "Maharaja Agrasen Institute of Technology",
+      "url": "https://mait.ac.in/",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "PSP Area, Plot No. 1, Sector 22, Rohini",
+        "addressLocality": "Delhi",
+        "postalCode": "110086",
+        "addressCountry": "IN"
+      }
+    }
+  }
+  </script>
 </head>
-
 <body>
+  <a class="skip" href="#main">Skip to content</a>
+  <span id="top-sentinel" aria-hidden="true"></span>
 
-<!-- INDEX -->
-<section id="home">
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="#top" aria-label="Team Jatayu, back to top">
+        <img src="assets/brand/jatayu-mark.webp" width="213" height="256" alt="">
+        <span class="brand-name">Team Jatayu</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Menu</span>
+        <span class="menu-bars" aria-hidden="true"></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="#about">Story</a></li>
+          <li><a href="#vehicle">Machine</a></li>
+          <li><a href="#team">Team</a></li>
+          <li><a href="#results">Results</a></li>
+          <li><a href="#world">World stage</a></li>
+          <li><a href="#sponsors">Partners</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a class="btn nav-cta" href="#sponsors">Partner with us <span class="arr" aria-hidden="true">&rarr;</span></a>
+      </nav>
+    </div>
+  </header>
 
-    <!-- Navigation -->
-    <nav class="navbar" id="navbar">
-        <div class="nav-container"> 
-            <a href="index.html" class="nav-logo">
-                <span class="logo-text">TEAM</span>
-                <span class="logo-accent">JATAYU</span>
-            </a>
-            <div class="nav-menu" id="nav-menu">
-                <a href="team-jatayu-ONE-FILE.html" class="nav-link active">Home</a>
-                <a href="#about" class="nav-link">About</a>
-                <a href="#vehicle" class="nav-link">Vehicle</a>
-                <a href="divisions.html" class="nav-link">Divisions</a>
-                <a href="team.html" class="nav-link">Team</a>
-                <a href="gallery.html" class="nav-link">Gallery</a>
-                <a href="#sponsors" class="nav-link">Sponsors</a>
-                <a href="#contact" class="nav-link">Contact</a>
-            </div>
-            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
-                <span class="hamburger"></span>
-            </button>
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-media">
+        <img src="assets/img/hero-flag-l.webp" srcset="assets/img/hero-flag-s.webp 800w, assets/img/hero-flag-l.webp 1600w" sizes="(min-width: 900px) 62vw, 100vw" width="800" height="1067" alt="Team Jatayu's electric all-terrain vehicle, Entry 33, draped in the Indian flag at Baja Student Korea 2026." fetchpriority="high">
+      </div>
+      <div class="container hero-inner">
+        <p class="eyebrow">Team Jatayu &middot; MAIT, New Delhi</p>
+        <h1 class="hero-title" id="hero-title"><span>Thrive till</span> <span>the end.</span></h1>
+        <p class="hero-sub">The electric off-road racing team of MAIT, New Delhi. Student-built since 2012, national champions, and India's Entry 33 in Korea.</p>
+        <div class="hero-ctas">
+          <a class="btn" href="#sponsors">Partner with us <span class="arr" aria-hidden="true">&rarr;</span></a>
+          <a class="btn btn--ghost" href="#world">The Korea story <span class="arr" aria-hidden="true">&rarr;</span></a>
         </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <section class="hero" id="hero">
-        <div class="hero-bg-container">
-            <div class="hero-parallax-layer" data-speed="0.3"></div>
-            <div class="hero-grid-overlay"></div>
-        </div>
-        <div class="hero-content">
-            <div class="hero-badge animate-on-scroll">
-                <span class="badge-dot"></span>
-                Engineering Excellence Since 2013
-            </div>
-            <h1 class="hero-title animate-on-scroll">
-                <span class="title-line">ENGINEERED</span>
-                <span class="title-line">FOR <span class="text-accent">VICTORY</span></span>
-            </h1>
-            <p class="hero-subtitle animate-on-scroll">
-                Pushing the boundaries of performance through precision engineering, 
-                innovative design, and unwavering commitment to excellence.
-            </p>
-            <div class="hero-cta animate-on-scroll">
-                <a href="#vehicle" class="btn btn-primary">
-                    <span>Explore the Vehicle</span>
-                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <path d="M5 12h14M12 5l7 7-7 7"/>
-                    </svg>
-                </a>
-                <a href="#contact" class="btn btn-secondary">
-                    <span>Partner With Us</span>
-                </a>
-            </div>
-            <div class="hero-stats animate-on-scroll">
-                <div class="stat-item">
-                    <span class="stat-number" data-count="13">0</span>
-                    <span class="stat-label">Years of Excellence</span>
-                </div>
-                <div class="stat-divider"></div>
-                <div class="stat-item">
-                    <span class="stat-number" data-count="30">0</span>
-                    <span class="stat-suffix">+</span>
-                    <span class="stat-label">Team Members</span>
-                </div>
-                <div class="stat-divider"></div>
-                <div class="stat-item">
-                    <span class="stat-number" data-count="40">0</span>
-                    <span class="stat-suffix">+</span>
-                    <span class="stat-label">Competitions</span>
-                </div>
-            </div>
-        </div>
-        <br><Br>
-        <div class="hero-scroll-indicator">
-            <span>Scroll to explore</span>
-            <div class="scroll-arrow"></div>
-        </div>
+      </div>
     </section>
 
-    <!-- About Section -->
-    <section class="section about-section" id="about">
-        <div class="container">
-            <div class="section-header animate-on-scroll">
-                <span class="section-tag">About Us</span>
-                <h2 class="section-title">THE <span class="text-accent">JATAYU</span> LEGACY</h2>
+    <div class="ticker" role="region" aria-label="Honours">
+      <div class="ticker-track">
+        <ul class="ticker-list">
+          <li><strong>ATVC 2026</strong> Overall National Champions</li>
+          <li><strong>Baja Student Korea 2026</strong> Entry 33</li>
+          <li><strong>FMAE 2021</strong> Overall Champions</li>
+          <li><strong>Enduro Student India 2018</strong> Overall Champions</li>
+          <li><strong>Baja SAE International 2018</strong> Represented India</li>
+          <li><strong>ATVC 2023</strong> 1st in Design</li>
+          <li><strong>BAJA SAEINDIA 2017</strong> 1st in Go Green</li>
+          <li><strong>MEGA ATV 2017</strong> 3rd overall</li>
+        </ul>
+        <ul class="ticker-list" aria-hidden="true">
+          <li><strong>ATVC 2026</strong> Overall National Champions</li>
+          <li><strong>Baja Student Korea 2026</strong> Entry 33</li>
+          <li><strong>FMAE 2021</strong> Overall Champions</li>
+          <li><strong>Enduro Student India 2018</strong> Overall Champions</li>
+          <li><strong>Baja SAE International 2018</strong> Represented India</li>
+          <li><strong>ATVC 2023</strong> 1st in Design</li>
+          <li><strong>BAJA SAEINDIA 2017</strong> 1st in Go Green</li>
+          <li><strong>MEGA ATV 2017</strong> 3rd overall</li>
+        </ul>
+      </div>
+    </div>
+
+    <section class="section latest" id="latest" aria-labelledby="latest-title">
+      <div class="container">
+        <h2 class="h2" id="latest-title" data-reveal>Latest from the team</h2>
+        <div class="latest-grid">
+          <article class="story-card story-card--lead" data-reveal>
+            <div class="story-media">
+              <img src="assets/img/team-flags-s.webp" srcset="assets/img/team-flags-s.webp 800w, assets/img/team-flags-l.webp 1600w" sizes="(min-width: 900px) 58vw, 100vw" width="800" height="1067" alt="The Team Jatayu squad with Indian flags around Entry 33 at the Baja Student Korea venue." loading="lazy" decoding="async">
             </div>
-            <div class="about-grid">
-                <div class="about-content animate-on-scroll">
-                    <p class="about-lead">
-                        Team Jatayu represents the pinnacle of student motorsport engineering. 
-                        Named after the legendary eagle from ancient mythology, we embody strength, 
-                        speed, and unwavering determination.
-                    </p>
-                    <p class="about-text">
-                        Founded with a vision to create world-class racing vehicles, our team brings 
-                        together the brightest engineering minds, united by a shared passion for 
-                        motorsport excellence. Every component we design, every system we optimize, 
-                        reflects our commitment to pushing the boundaries of what's possible.
-                    </p>
-                    <p class="about-text">
-                        Our approach combines rigorous engineering methodology with creative innovation. 
-                        We don't just build vehicles—we engineer solutions that challenge conventions 
-                        and set new standards in student motorsport.
-                    </p>
-                    <div class="about-values">
-                        <div class="value-item">
-                            <div class="value-icon">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                    <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
-                                </svg>
-                            </div>
-                            <h4>Excellence</h4>
-                            <p>Pursuing perfection in every detail</p>
-                        </div>
-                        <div class="value-item">
-                            <div class="value-icon">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                    <circle cx="12" cy="12" r="10"/>
-                                    <path d="M12 6v6l4 2"/>
-                                </svg>
-                            </div>
-                            <h4>Precision</h4>
-                            <p>Engineering with surgical accuracy</p>
-                        </div>
-                        <div class="value-item">
-                            <div class="value-icon">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                    <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
-                                </svg>
-                            </div>
-                            <h4>Innovation</h4>
-                            <p>Challenging the status quo</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="about-visual animate-on-scroll">
-                    <div class="about-image-container">
-                        <div class="image-placeholder">
-                            <div class="placeholder-content">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                                    <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
-                                    <circle cx="8.5" cy="8.5" r="1.5"/>
-                                    <polyline points="21 15 16 10 5 21"/>
-                                </svg>
-                                <span>Team Photo</span>
-                            </div>
-                        </div>
-                        <div class="image-frame"></div>
-                    </div>
-                    <div class="about-quote">
-                        <blockquote>
-                            "Engineering is not just about building machines. It's about building dreams."
-                        </blockquote>
-                    </div>
-                </div>
+            <div class="story-body">
+              <p class="story-meta">July 2026</p>
+              <h3 class="h3"><a class="stretched" href="#world">India's Entry 33 at Baja Student Korea</a></h3>
+              <p>The first Indian collegiate team invited to the event came home with a KSAE Certificate of Appreciation.</p>
             </div>
+          </article>
+          <article class="story-card story-card--title" data-reveal style="--i:1">
+            <p class="p1" aria-hidden="true">P1</p>
+            <div class="story-body">
+              <p class="story-meta">ATVC 2026</p>
+              <h3 class="h3"><a class="stretched" href="#results">Overall National Champions</a></h3>
+              <p>1st in Endurance and Acceleration. 2nd in Maneuverability and Innovation.</p>
+            </div>
+          </article>
+          <article class="story-card" data-reveal style="--i:2">
+            <div class="story-media">
+              <img src="assets/img/prep-crew-s.webp" srcset="assets/img/prep-crew-s.webp 800w, assets/img/prep-crew-l.webp 1600w" sizes="(min-width: 900px) 38vw, 100vw" width="800" height="1067" alt="Team members working on the car at the preparation base." loading="lazy" decoding="async">
+            </div>
+            <div class="story-body">
+              <p class="story-meta">Season 2027</p>
+              <h3 class="h3"><a class="stretched" href="#now">29 new engineers join the team</a></h3>
+              <p>Interviews are done and all five technical departments are filled. The 2027 build starts now.</p>
+            </div>
+          </article>
         </div>
+      </div>
     </section>
 
-    <!-- Vehicle Section -->
-    <section class="section vehicle-section" id="vehicle">
-        <div class="vehicle-bg-element"></div>
-        <div class="container">
-            <div class="section-header animate-on-scroll">
-                <span class="section-tag">Our Machine</span>
-                <h2 class="section-title">THE <span class="text-accent">VEHICLE</span></h2>
-            </div>
-            <div class="vehicle-showcase">
-                <div class="vehicle-main animate-on-scroll">
-                    <div class="vehicle-image-container">
-                        <div class="vehicle-placeholder">
-                            <div class="placeholder-content large">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
-                                    <path d="M7 17m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"/>
-                                    <path d="M17 17m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"/>
-                                    <path d="M5 17h-2v-6l2-5h9l4 5h1a2 2 0 0 1 2 2v4h-2m-4 0h-6m-6 -6h15m-6 0v-5"/>
-                                </svg>
-                                <span><img src="snt.jpeg"></span>
-                            </div>
-                        </div>
-                        <div class="vehicle-frame"></div>
-                    </div>
-                </div>
-                <div class="vehicle-specs animate-on-scroll">
-                    <h3 class="specs-title">Technical Specifications</h3>
-                    <div class="specs-grid">
-                        <div class="spec-card">
-                            <div class="spec-header">
-                                <span class="spec-label">Motor</span>
-                                <span class="spec-icon">
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                        <circle cx="12" cy="12" r="3"/>
-                                        <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
-                                    </svg>
-                                </span>
-                            </div>
-                            <span class="spec-value">PMSM Axial Flux</span>
-                            <span class="spec-detail">Torus Robotics TAFM v2</span>
-                        </div>
-                        <div class="spec-card">
-                            <div class="spec-header">
-                                <span class="spec-label">Power Output</span>
-                                <span class="spec-icon">
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                        <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
-                                    </svg>
-                                </span>
-                            </div>
-                            <span class="spec-value">~9kW</span>
-                            <span class="spec-detail">Peak Power</span>
-                        </div>
-                        <div class="spec-card">
-                            <div class="spec-header">
-                                <span class="spec-label">Weight</span>
-                                <span class="spec-icon">
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                        <path d="M12 3v18M3 12h18"/>
-                                    </svg>
-                                </span>
-                            </div>
-                            <span class="spec-value">~198 kg</span>
-                            <span class="spec-detail">Curb weight</span>
-                        </div>
-                        <div class="spec-card">
-                            <div class="spec-header">
-                                <span class="spec-label">Chassis</span>
-                                <span class="spec-icon">
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                        <rect x="3" y="3" width="18" height="18" rx="2"/>
-                                        <path d="M3 9h18M9 21V9"/>
-                                    </svg>
-                                </span>
-                            </div>
-                            <span class="spec-value">Chromoly Steel</span>
-                            <span class="spec-detail">Space Frame</span>
-                        </div>
-                        <div class="spec-card">
-                            <div class="spec-header">
-                                <span class="spec-label">Suspension</span>
-                                <span class="spec-icon">
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                        <path d="M12 2v20M2 12h20"/>
-                                        <circle cx="12" cy="12" r="4"/>
-                                    </svg>
-                                </span>
-                            </div>
-                            <span class="spec-value">Fox Float 3 Evol R & RC2</span>
-                            <span class="spec-detail">Front & Rear</span>
-                        </div>
-                        <div class="spec-card">
-                            <div class="spec-header">
-                                <span class="spec-label">Battery</span>
-                                <span class="spec-icon">
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                        <path d="M13 17l5-5-5-5M6 17l5-5-5-5"/>
-                                    </svg>
-                                </span>
-                            </div>
-                            <span class="spec-value">72V Nominal 80Ah</span>
-                            <span class="spec-detail">Likraft</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="vehicle-features animate-on-scroll">
-                <div class="feature-item">
-                    <div class="feature-number">01</div>
-                    <h4>Aerodynamic Excellence</h4>
-                    <p>CFD-optimized bodywork designed for maximum downforce with minimal drag.</p>
-                </div>
-                <div class="feature-item">
-                    <div class="feature-number">02</div>
-                    <h4>Data-Driven Development</h4>
-                    <p>Extensive telemetry systems for real-time performance monitoring and analysis.</p>
-                </div>
-                <div class="feature-item">
-                    <div class="feature-number">03</div>
-                    <h4>Lightweight Construction</h4>
-                    <p>Strategic use of composite materials to achieve optimal power-to-weight ratio.</p>
-                </div>
-            </div>
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-copy">
+          <h2 class="h2" id="about-title" data-reveal>Named for the bird that fought on.</h2>
+          <div class="prose" data-reveal style="--i:1">
+            <p class="lead">In the Ramayana, the great bird Jatayu flew at Ravana to save Sita and fought until his wings were cut. We carry his name, and his refusal to quit, in our motto: thrive till the end.</p>
+            <p>Team Jatayu is the official SAEINDIA Collegiate Club team of Maharaja Agrasen Institute of Technology, New Delhi. Every season we design, build, test and race our own all-terrain vehicle. The chassis, powertrain, brakes and electronics are made by students, in our college workshops.</p>
+            <p>In 2023 we moved from combustion engines to electric power. Three seasons later, the electric car won the national title.</p>
+          </div>
         </div>
+        <figure class="about-figure" data-reveal style="--i:2">
+          <img src="assets/img/crew-car-s.webp" srcset="assets/img/crew-car-s.webp 800w, assets/img/crew-car-l.webp 1600w" sizes="(min-width: 960px) 40vw, 100vw" width="800" height="1067" alt="Three Team Jatayu crew members in crew vests sitting on Entry 33 in the paddock tent." loading="lazy" decoding="async">
+          <figcaption>One vehicle. One team. Gunsan, July 2026.</figcaption>
+        </figure>
+      </div>
     </section>
 
-    <!-- Sponsors Section -->
-    <section class="section sponsors-section" id="sponsors">
-        <div class="sponsors-bg-pattern"></div>
-        <div class="container">
-            <div class="section-header animate-on-scroll">
-                <span class="section-tag">Our Partners</span>
-                <h2 class="section-title">SPONSORS & <span class="text-accent">PARTNERS</span></h2>
-                <p class="section-description">
-                    Our success is built on strong partnerships. We're grateful to our sponsors 
-                    who believe in our vision and support our journey to excellence.
-                </p>
-            </div>
-            
-            <!-- Sponsors Showcase -->
-            <div class="sponsors-showcase">
-                <!-- Title Sponsors - Premium Display -->
-                <div class="sponsor-tier title-sponsor-tier animate-on-scroll">
-                    <div class="tier-header">
-                        <div class="tier-badge premium">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
-                            </svg>
-                            <span>Title Sponsor</span>
-                        </div>
-                        <div class="tier-line"></div>
-                    </div>
-                    <!-- Title Sponsor -->
-<div class="title-sponsors-grid">
-    <div class="sponsor-card-premium">
-        <img src="IMAGES/title_sponsor_restless.png.jpeg" alt="RESTLESS Logo">
-        <div class="sponsor-info">
-            <span class="sponsor-name">RESTLESS</span>
-            <span class="sponsor-type">Title Sponsor</span>
-        </div>
-    </div>
-</div>
-
-<!-- Gold Sponsors -->
-<div class="gold-sponsors-wrapper">
-    <div class="gold-sponsors-track">
-    
-    <!-- ORIGINAL SET -->
-    <div class="sponsor-card-gold"><img src="IMAGES/kaloti.jpeg"></div>
-    <div class="sponsor-card-gold"><img src="IMAGES/ems.jpeg"></div>
-    <div class="sponsor-card-gold"><img src="IMAGES/mitutoyo.jpeg"></div>
-    <div class="sponsor-card-gold"><img src="IMAGES/tms.jpeg"></div>
-
-    <!-- EXACT DUPLICATE -->
-    <div class="sponsor-card-gold"><img src="IMAGES/kaloti.jpeg"></div>
-    <div class="sponsor-card-gold"><img src="IMAGES/ems.jpeg"></div>
-    <div class="sponsor-card-gold"><img src="IMAGES/mitutoyo.jpeg"></div>
-    <div class="sponsor-card-gold"><img src="IMAGES/tms.jpeg"></div>
-
-</div>
-</div>
-
-<!-- Silver Sponsors -->
-<div class="tech-sponsors-grid">
-    <div class="sponsor-card-tech">
-        <img src="IMAGES/Castrol Horizontal Logo CMYK (1) copy_page-0001.jpg" alt="Castrol">
-    </div>
-    <div class="sponsor-card-tech">
-        <img src="IMAGES/ssre logo_page-0001.jpg" alt="SSRE">
-    </div>
-    <div class="sponsor-card-tech">
-        <img src="IMAGES/torus.png" alt="Torus Robotics">
-    </div>
-    <div class="sponsor-card-tech">
-        <img src="IMAGES/DLV Logo (3) copy_page-0002.jpg" alt="Delhivery">
-    </div>
-</div>
-            </div>
-            <br>
-            <!-- Partnership CTA Banner -->
-            <div class="sponsor-cta-banner animate-on-scroll">
-                <div class="cta-bg-element"></div>
-                <div class="cta-content">
-                    <div class="cta-text">
-                        <h3>Partner With Us</h3>
-                        <p>Join our journey to excellence. We offer unique branding opportunities, technical collaborations, and access to passionate engineering talent.</p>
-                    </div>
-                    <div class="cta-benefits">
-                        <div class="benefit-item">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <polyline points="20 6 9 17 4 12"/>
-                            </svg>
-                            <span>Brand Exposure</span>
-                        </div>
-                        <div class="benefit-item">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <polyline points="20 6 9 17 4 12"/>
-                            </svg>
-                            <span>R&D Collaboration</span>
-                        </div>
-                        <div class="benefit-item">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <polyline points="20 6 9 17 4 12"/>
-                            </svg>
-                            <span>Talent Pipeline</span>
-                        </div>
-                    </div>
-                    <a href="#contact" class="btn btn-primary btn-cta">
-                        <span>Become a Partner</span>
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="btn-icon">
-                            <path d="M5 12h14M12 5l7 7-7 7"/>
-                        </svg>
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-    <br>
-
-    <div class="timeline">
-
-    <div class="timeline-item animate-on-scroll" data-year="2025">
-        <div class="timeline-marker"></div>
-        <div class="timeline-content">
-            <span class="timeline-year">2025</span>
-            <h4>ATVC</h4>
-            <p>
-                Achieved top-tier consistency with 4th in Design, 5th in Endurance, strong finishes across Acceleration, Manoeuvre, Cost, and Sales, securing Overall 6th position.
-            </p>
-        </div>
-    </div>
-
-    <div class="timeline-item animate-on-scroll" data-year="2024">
-        <div class="timeline-marker"></div>
-        <div class="timeline-content">
-            <span class="timeline-year">2024</span>
-            <h4>BAJA SAE India (E-BAJA)</h4>
-            <p>
-                Competed in the electric category with top-10 finishes in Cost, Sales, and Endurance events, marking a significant step in electric vehicle development.
-            </p>
-        </div>
-    </div>
-
-    <div class="timeline-item animate-on-scroll" data-year="2023">
-        <div class="timeline-marker"></div>
-        <div class="timeline-content">
-            <span class="timeline-year">2023</span>
-            <h4>ATVC</h4>
-            <p>
-                Secured 1st position in Design Event, podium finish in Endurance, earned Best Captain award, and finished Overall 2nd nationally.
-            </p>
-        </div>
-    </div>
-
-    <div class="timeline-item animate-on-scroll" data-year="2022">
-        <div class="timeline-marker"></div>
-        <div class="timeline-content">
-            <span class="timeline-year">2022</span>
-            <h4>BAJA SAE India</h4>
-            <p>
-                Demonstrated strong vehicle dynamics with podium contention in Manoeuvrability and Suspension & Traction events.
-            </p>
-        </div>
-    </div>
-
-    <div class="timeline-item animate-on-scroll" data-year="2021">
-        <div class="timeline-marker"></div>
-        <div class="timeline-content">
-            <span class="timeline-year">2021</span>
-            <h4>FMAE Championship</h4>
-            <p>
-                Crowned Overall Champions with multiple 1st place finishes in Rock Climbing, Suspension & Traction, and Sales events.
-            </p>
-        </div>
-    </div>
-
-    <div class="timeline-item animate-on-scroll" data-year="2020">
-        <div class="timeline-marker"></div>
-        <div class="timeline-content">
-            <span class="timeline-year">2020</span>
-            <h4>Enduro Student India</h4>
-            <p>
-                Achieved 1st in Design Validation and secured multiple podiums, finishing Overall 4th in a highly competitive season.
-            </p>
-        </div>
-    </div>
-
-    <div class="timeline-item animate-on-scroll" data-year="2019">
-        <div class="timeline-marker"></div>
-        <div class="timeline-content">
-            <span class="timeline-year">2019</span>
-            <h4>BAJA SAE India</h4>
-            <p>
-                Earned podium finishes in Manoeuvrability and Spirit events, concluding the season with an Overall 4th rank.
-            </p>
-        </div>
-    </div>
-
-    <div class="timeline-item animate-on-scroll" data-year="2018">
-        <div class="timeline-marker"></div>
-        <div class="timeline-content">
-            <span class="timeline-year">2018</span>
-            <h4>ESI & BAJA SAE International</h4>
-            <p>
-                Became Overall Champions at Enduro Student India and represented India globally at Baja SAE International in the USA.
-            </p>
-        </div>
-    </div>
-
-    <div class="timeline-item animate-on-scroll" data-year="2017">
-        <div class="timeline-marker"></div>
-        <div class="timeline-content">
-            <span class="timeline-year">2017</span>
-            <h4>BAJA SAE India & MEGA ATV</h4>
-            <p>
-                Secured 1st in Go Green at BAJA SAE India and achieved Overall 3rd position at MEGA ATV with multiple podium finishes.
-            </p>
-        </div>
-    </div>
-
-    <div class="timeline-item animate-on-scroll" data-year="2016">
-        <div class="timeline-marker"></div>
-        <div class="timeline-content">
-            <span class="timeline-year">2016</span>
-            <h4>BAJA SAE India</h4>
-            <p>
-                Finished 2nd in Design and Manoeuvrability events, showcasing early technical excellence with an Overall 6th rank.
-            </p>
-        </div>
-    </div>
-
-    <div class="timeline-item animate-on-scroll" data-year="2015">
-        <div class="timeline-marker"></div>
-        <div class="timeline-content">
-            <span class="timeline-year">2015</span>
-            <h4>Enduro Student India</h4>
-            <p>
-                Marked the beginning of competitive success with strong finishes across Cost, Design, Acceleration, and Weight Pull events.
-            </p>
-        </div>
-    </div>
-
-    <div class="timeline-item animate-on-scroll" data-year="2013">
-    <div class="timeline-marker"></div>
-    <div class="timeline-content">
-        <span class="timeline-year">2013</span>
-        <h4>Foundation Year</h4>
-        <p>
-            Team Jatayu was founded with the vision of designing and building competitive all-terrain vehicles through student-led engineering excellence.
-        </p>
-    </div>
-</div>
-
-
-    <br>
-
-</div>
-
-
-    <!-- Contact Section -->
-    <section class="section contact-section" id="contact">
-        <div class="container">
-            <div class="section-header animate-on-scroll">
-                <span class="section-tag">Get In Touch</span>
-                <h2 class="section-title">CONTACT <span class="text-accent">US</span></h2>
-            </div>
-            <div class="contact-grid">
-                <div class="contact-info animate-on-scroll">
-                    <h3>Let's Build Something Extraordinary</h3>
-                    <p>
-                        Whether you're interested in sponsorship opportunities, technical collaborations, 
-                        or simply want to learn more about our team, we'd love to hear from you.
-                    </p>
-                    <div class="contact-details">
-                        <div class="contact-item">
-                            <div class="contact-icon">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
-                                    <polyline points="22,6 12,13 2,6"/>
-                                </svg>
-                            </div>
-                            <div class="contact-text">
-                                <span class="label">Email</span>
-                                <a href="mailto:teamjatayumait@gmail.com">teamjatayumait@gmail.com</a>
-                            </div>
-                        </div>
-                        <div class="contact-item">
-                            <div class="contact-icon">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
-                                    <circle cx="12" cy="10" r="3"/>
-                                </svg>
-                            </div>
-                            <div class="contact-text">
-                                <span class="label">Location</span>
-                                <span>University Campus, India</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="social-links">
-                        <a href="https://www.instagram.com/teamjatayu/" target="_blank" class="social-link" aria-label="Instagram">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
-                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
-                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
-                            </svg>
-                        </a>
-                    </div>
-                </div>
-                <div class="contact-form-container animate-on-scroll">
-                    <form class="contact-form" id="contact-form">
-                        <div class="form-group">
-                            <label for="name">Full Name</label>
-                            <input type="text" id="name" name="name" required placeholder="John Doe">
-                            <span class="error-message" id="name-error"></span>
-                        </div>
-                        <div class="form-group">
-                            <label for="email">Email Address</label>
-                            <input type="email" id="email" name="email" required placeholder="john@example.com">
-                            <span class="error-message" id="email-error"></span>
-                        </div>
-                        <div class="form-group">
-                            <label for="subject">Subject</label>
-                            <select id="subject" name="subject" required>
-                                <option value="">Select a subject</option>
-                                <option value="sponsorship">Sponsorship Inquiry</option>
-                                <option value="partnership">Technical Partnership</option>
-                                <option value="media">Media Inquiry</option>
-                                <option value="recruitment">Join the Team</option>
-                                <option value="other">Other</option>
-                            </select>
-                            <span class="error-message" id="subject-error"></span>
-                        </div>
-                        <div class="form-group">
-                            <label for="message">Message</label>
-                            <textarea id="message" name="message" rows="5" required placeholder="Tell us about your inquiry..."></textarea>
-                            <span class="error-message" id="message-error"></span>
-                        </div>
-                        <button type="submit" class="btn btn-primary btn-full">
-                            <span>Send Message</span>
-                            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <line x1="22" y1="2" x2="11" y2="13"/>
-                                <polygon points="22 2 15 22 11 13 2 9 22 2"/>
-                            </svg>
-                        </button>
-                    </form>
-                    <div class="form-success" id="form-success">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
-                            <polyline points="22 4 12 14.01 9 11.01"/>
-                        </svg>
-                        <h4>Message Sent!</h4>
-                        <p>Thank you for reaching out. We'll get back to you soon.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
+    <section class="numbers" aria-label="Team Jatayu in numbers">
+      <div class="container">
+        <dl class="stats">
+          <div data-reveal><dt>Founded at MAIT</dt><dd>2012</dd></div>
+          <div data-reveal style="--i:1"><dt>Overall championship titles</dt><dd>3<small>ESI 2018, FMAE 2021, ATVC 2026</small></dd></div>
+          <div data-reveal style="--i:2"><dt>Countries raced in</dt><dd>3<small>India, USA, South Korea</small></dd></div>
+          <div data-reveal style="--i:3"><dt>Racing electric since</dt><dd>2023</dd></div>
+        </dl>
+      </div>
     </section>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-grid">
-                <div class="footer-brand">
-                    <a href="index.html" class="footer-logo">
-                        <span class="logo-text">TEAM</span>
-                        <span class="logo-accent">JATAYU</span>
-                    </a>
-                    <p>Engineering excellence in motorsport since 2013.</p>
-                </div>
-                <div class="footer-links">
-                    <h4>Quick Links</h4>
-                    <a href="team-jatayu-ONE-FILE.html">Home</a>
-                    <a href="#about">About</a>
-                    <a href="#vehicle">Vehicle</a>
-                    <a href="divisions.html">Divisions</a>
-                </div>
-                <div class="footer-links">
-                    <h4>Resources</h4>
-                    <a href="gallery.html">Gallery</a>
-                    <a href="#sponsors">Sponsors</a>
-                    <a href="#contact">Contact</a>
-                </div>
-                <div class="footer-newsletter">
-                    <h4>Stay Updated</h4>
-                    <p>Follow our journey to engineering excellence.</p>
-                    <div class="social-links">
-                        <a href="" class="social-link" aria-label="Instagram">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
-                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
-                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
-                            </svg>
-                        </a>
-                    </div>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2013 Team Jatayu. All rights reserved.</p>
-                <p>Engineered with precision.</p>
-            </div>
+    <section class="section vision" id="vision" aria-labelledby="vision-title">
+      <div class="container">
+        <h2 class="sr-only" id="vision-title">Vision, mission and the road ahead</h2>
+        <div class="manifesto">
+          <div class="manifesto-row" data-reveal>
+            <h3 class="manifesto-label">Vision</h3>
+            <p class="manifesto-text">Make Indian student engineering a regular sight on international start lines.</p>
+          </div>
+          <div class="manifesto-row" data-reveal>
+            <h3 class="manifesto-label">Mission</h3>
+            <p class="manifesto-text">Design, build and race electric all-terrain vehicles that students make from the first sketch to the last weld, and hand every lesson to the next batch.</p>
+          </div>
+          <div class="manifesto-row" data-reveal>
+            <h3 class="manifesto-label">Road ahead</h3>
+            <p class="manifesto-text">Carry what Korea taught us into the 2027 car: lighter, tougher and smarter, with our own electronics. Then take Indian engineering back to the world stage.</p>
+          </div>
         </div>
-    </footer>
+      </div>
+    </section>
 
-    <script src="js/main.js"></script>
+    <section class="section machine" id="vehicle" aria-labelledby="machine-title">
+      <div class="container">
+        <p class="eyebrow" data-reveal>TJ26</p>
+        <h2 class="h2" id="machine-title" data-reveal>Built in India. <span class="tone">Tested for Korea.</span></h2>
+        <p class="section-lead" data-reveal>Our 2026 electric all-terrain vehicle, raced as Entry 33 at Baja Student Korea.</p>
+        <div class="machine-grid">
+          <figure class="anatomy" data-reveal>
+            <img src="assets/img/car-front-s.webp" srcset="assets/img/car-front-s.webp 800w, assets/img/car-front-l.webp 1600w" sizes="(min-width: 1000px) 42vw, 100vw" width="800" height="1067" alt="Front view of TJ26 at technical inspection, with race number 33 and the Indian flag on the firewall." loading="lazy" decoding="async">
+            <span class="pin" data-pin="a" style="--x:58%;--y:36%" aria-hidden="true">A</span>
+            <span class="pin" data-pin="b" style="--x:45%;--y:62%" aria-hidden="true">B</span>
+            <span class="pin" data-pin="c" style="--x:68%;--y:70%" aria-hidden="true">C</span>
+            <span class="pin" data-pin="d" style="--x:86%;--y:84%" aria-hidden="true">D</span>
+          </figure>
+          <div class="machine-specs">
+            <ol class="legend" data-reveal>
+              <li data-pin="a"><b aria-hidden="true">A</b><span><strong>Firewall</strong> The tricolour and the team name, right behind the driver.</span></li>
+              <li data-pin="b"><b aria-hidden="true">B</b><span><strong>Entry 33</strong> Our race number at Baja Student Korea 2026.</span></li>
+              <li data-pin="c"><b aria-hidden="true">C</b><span><strong>Dampers</strong> FOX Float 3 Evol R and RC2.</span></li>
+              <li data-pin="d"><b aria-hidden="true">D</b><span><strong>Tyres</strong> 22&times;7-10 front, 21&times;7-10 rear.</span></li>
+            </ol>
+            <dl class="spec-tiles" data-reveal>
+              <div><dt>Peak power</dt><dd class="spec-value">~9<small>kW</small></dd><dd class="spec-note">Torus Robotics TAFM-V2 axial-flux motor</dd></div>
+              <div><dt>Battery</dt><dd class="spec-value">72<small>V</small></dd><dd class="spec-note">Nominal voltage, 80 Ah pack by Likraft</dd></div>
+              <div><dt>Weight</dt><dd class="spec-value">320<small>kg</small></dd><dd class="spec-note">As listed in the official entry book</dd></div>
+              <div><dt>Wheelbase</dt><dd class="spec-value">1,447<small>mm</small></dd><dd class="spec-note">2,007 mm long, 1,560 mm wide, 1,121 mm tall</dd></div>
+            </dl>
+            <p class="machine-foot" data-reveal>Chassis: chromoly steel space frame. Dimensions and weight as listed in the official Baja Student Korea 2026 entry book.</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-</section>
+    <section class="section team" id="team" aria-labelledby="team-title">
+      <div class="container">
+        <h2 class="h2" id="team-title" data-reveal>Six departments. <span class="tone">One car.</span></h2>
+        <ol class="process" data-reveal>
+          <li><h3>Design</h3><p>Model the chassis and every sub-assembly in CAD, and test them virtually before a tube is cut.</p></li>
+          <li><h3>Fabricate</h3><p>Cut, grind, drill, braze and weld the parts ourselves, in our college workshops.</p></li>
+          <li><h3>Test</h3><p>Run the car under hard conditions and fix what breaks before a competition finds it.</p></li>
+        </ol>
+        <div class="team-grid">
+          <div class="departments" data-reveal>
+            <details name="dept" open>
+              <summary><span class="dept-name">Powertrain</span><span class="dept-count">8 joined for 2027</span></summary>
+              <div class="dept-body">
+                <p>Turns battery energy into traction: the axial-flux motor, its controller, the transmission and the final drive.</p>
+                <ul class="chips"><li>MATLAB</li><li>Motor control</li><li>Drivetrain</li></ul>
+              </div>
+            </details>
+            <details name="dept">
+              <summary><span class="dept-name">Design</span><span class="dept-count">7 joined for 2027</span></summary>
+              <div class="dept-body">
+                <p>Owns the chassis and the CAD model of the whole car, and checks it with structural analysis so it stays light and strong.</p>
+                <ul class="chips"><li>SOLIDWORKS</li><li>ANSYS</li><li>Structural analysis</li></ul>
+              </div>
+            </details>
+            <details name="dept">
+              <summary><span class="dept-name">Vehicle dynamics</span><span class="dept-count">8 joined for 2027</span></summary>
+              <div class="dept-body">
+                <p>Suspension geometry, dampers, steering and tyres: everything that decides how the car meets the ground.</p>
+                <ul class="chips"><li>Suspension kinematics</li><li>Steering</li><li>Damper tuning</li></ul>
+              </div>
+            </details>
+            <details name="dept">
+              <summary><span class="dept-name">Braking</span><span class="dept-count">4 joined for 2027</span></summary>
+              <div class="dept-body">
+                <p>Sizes, builds and validates the braking system so all four wheels lock on demand, every time.</p>
+                <ul class="chips"><li>Brake calculations</li><li>Hydraulics</li><li>Safety</li></ul>
+              </div>
+            </details>
+            <details name="dept">
+              <summary><span class="dept-name">Electrical &amp; electronics</span><span class="dept-count">2 joined for 2027</span></summary>
+              <div class="dept-body">
+                <p>The battery and power system, wiring harness, safety circuits, data acquisition and the driver display.</p>
+                <ul class="chips"><li>Battery management</li><li>CAN bus</li><li>PCB design</li><li>Telemetry</li></ul>
+              </div>
+            </details>
+            <details name="dept">
+              <summary><span class="dept-name">Management</span><span class="dept-count">Off the car</span></summary>
+              <div class="dept-body">
+                <p>Sponsorship, sales, finance and logistics. The work that gets a car, and a team, to the start line.</p>
+                <ul class="chips"><li>Sponsorship</li><li>Sales</li><li>Finance</li><li>Logistics</li></ul>
+              </div>
+            </details>
+          </div>
+          <figure class="team-figure" data-reveal style="--i:1">
+            <img src="assets/img/prep-base-s.webp" srcset="assets/img/prep-base-s.webp 800w, assets/img/prep-base-l.webp 1600w" sizes="(min-width: 1000px) 36vw, 100vw" width="800" height="1067" alt="Team members repairing the car at the Kunsan National University preparation base." loading="lazy" decoding="async">
+            <figcaption>Preparation base, Kunsan National University.</figcaption>
+          </figure>
+        </div>
+        <p class="advisor" data-reveal>Faculty advisor: <strong>Rakesh Chander Saini</strong></p>
+      </div>
+    </section>
 
-<script>
-/* ========================================
-   Team Jatayu - Main JavaScript
-   ======================================== */
+    <section class="section results" id="results" aria-labelledby="results-title">
+      <div class="container results-head">
+        <h2 class="h2" id="results-title" data-reveal>Results, season by season.</h2>
+        <div class="scroller-btns">
+          <button class="icon-btn" type="button" data-scroll="-1" aria-controls="timeline" aria-label="Show newer seasons">&larr;</button>
+          <button class="icon-btn" type="button" data-scroll="1" aria-controls="timeline" aria-label="Show older seasons">&rarr;</button>
+        </div>
+      </div>
+      <ol class="timeline" id="timeline" tabindex="0" aria-label="Competition results, newest first">
+        <li class="tl is-intl">
+          <span class="tl-year">2026</span>
+          <h3 class="tl-event">Baja Student Korea</h3>
+          <p class="tl-result">Entry 33 in Gunsan. The first Indian collegiate team invited, recognised with a KSAE Certificate of Appreciation.</p>
+          <p class="tags"><span class="tag tag--intl">International</span></p>
+        </li>
+        <li class="tl is-title">
+          <span class="tl-year">2026</span>
+          <h3 class="tl-event">ATVC</h3>
+          <p class="tl-result">Overall National Champions. 1st in Endurance and Acceleration, 2nd in Maneuverability and Innovation.</p>
+          <p class="tags"><span class="tag">Champions</span></p>
+        </li>
+        <li class="tl">
+          <span class="tl-year">2025</span>
+          <h3 class="tl-event">ATVC</h3>
+          <p class="tl-result">4th in Design and 5th in Endurance, with solid finishes in Acceleration, Maneuverability, Cost and Sales. 6th overall.</p>
+        </li>
+        <li class="tl">
+          <span class="tl-year">2024</span>
+          <h3 class="tl-event">BAJA SAEINDIA, electric</h3>
+          <p class="tl-result">Top-10 finishes in Cost, Sales and Endurance in the electric category.</p>
+        </li>
+        <li class="tl">
+          <span class="tl-year">2023</span>
+          <h3 class="tl-event">ATVC</h3>
+          <p class="tl-result">1st in Design, an Endurance podium, the Best Captain award and 2nd overall. The year the team went electric.</p>
+        </li>
+        <li class="tl">
+          <span class="tl-year">2022</span>
+          <h3 class="tl-event">BAJA SAEINDIA</h3>
+          <p class="tl-result">In podium contention in Maneuverability and in Suspension &amp; Traction.</p>
+        </li>
+        <li class="tl is-title">
+          <span class="tl-year">2021</span>
+          <h3 class="tl-event">FMAE Championship</h3>
+          <p class="tl-result">Overall Champions, with 1st place in Rock Climbing, Suspension &amp; Traction, and Sales.</p>
+          <p class="tags"><span class="tag">Champions</span></p>
+        </li>
+        <li class="tl">
+          <span class="tl-year">2020</span>
+          <h3 class="tl-event">Enduro Student India</h3>
+          <p class="tl-result">1st in Design Validation and 4th overall in a close season.</p>
+        </li>
+        <li class="tl">
+          <span class="tl-year">2019</span>
+          <h3 class="tl-event">BAJA SAEINDIA</h3>
+          <p class="tl-result">Podiums in Maneuverability and Spirit, and 4th overall.</p>
+        </li>
+        <li class="tl is-title is-intl">
+          <span class="tl-year">2018</span>
+          <h3 class="tl-event">ESI and Baja SAE International</h3>
+          <p class="tl-result">Overall Champions at Enduro Student India, then represented India at Baja SAE International in the USA.</p>
+          <p class="tags"><span class="tag">Champions</span><span class="tag tag--intl">International</span></p>
+        </li>
+        <li class="tl">
+          <span class="tl-year">2017</span>
+          <h3 class="tl-event">BAJA SAEINDIA and MEGA ATV</h3>
+          <p class="tl-result">1st in Go Green at BAJA SAEINDIA and 3rd overall at MEGA ATV.</p>
+        </li>
+        <li class="tl">
+          <span class="tl-year">2016</span>
+          <h3 class="tl-event">BAJA SAEINDIA</h3>
+          <p class="tl-result">2nd in Design and Maneuverability, and 6th overall.</p>
+        </li>
+        <li class="tl">
+          <span class="tl-year">2015</span>
+          <h3 class="tl-event">Enduro Student India</h3>
+          <p class="tl-result">The record starts: strong finishes in Cost, Design, Acceleration and Weight Pull.</p>
+        </li>
+        <li class="tl">
+          <span class="tl-year">2012</span>
+          <h3 class="tl-event">Founded</h3>
+          <p class="tl-result">Team Jatayu is set up at MAIT to design and build student all-terrain vehicles.</p>
+        </li>
+      </ol>
+    </section>
 
-(function() {
-    'use strict';
+    <section class="section world" id="world" aria-labelledby="world-title">
+      <div class="container">
+        <p class="eyebrow" data-reveal>Baja Student Korea 2026</p>
+        <h2 class="h2" id="world-title" data-reveal>From New Delhi <span class="tone">to Gunsan.</span></h2>
+        <p class="section-lead" data-reveal>The first Indian collegiate team invited to Baja Student Korea, and the only team from India on the grid.</p>
 
-    /* ========================================
-       DOM Elements
-       ======================================== */
-    const navbar = document.getElementById('navbar');
-    const navToggle = document.getElementById('nav-toggle');
-    const navMenu = document.getElementById('nav-menu');
-    const contactForm = document.getElementById('contact-form');
-    const formSuccess = document.getElementById('form-success');
-    const filterBtns = document.querySelectorAll('.filter-btn');
-    const galleryItems = document.querySelectorAll('.gallery-item');
-    const animatedElements = document.querySelectorAll('.animate-on-scroll');
-    const parallaxLayers = document.querySelectorAll('.hero-parallax-layer');
-    const statNumbers = document.querySelectorAll('.stat-number[data-count]');
+        <div class="route" data-reveal role="img" aria-label="Route: New Delhi to Incheon by air, about 4,650 kilometres, then by bus to Gunsan.">
+          <div class="stop"><strong>New Delhi</strong><span>28.61&deg;N 77.21&deg;E</span></div>
+          <div class="leg"><span>By air, about 4,650 km</span></div>
+          <div class="stop"><strong>Incheon</strong><span>37.46&deg;N 126.44&deg;E</span></div>
+          <div class="leg leg--short"><span>By bus</span></div>
+          <div class="stop"><strong>Gunsan</strong><span>35.97&deg;N 126.74&deg;E</span></div>
+        </div>
 
-    /* ========================================
-       Navigation
-       ======================================== */
-    
-    // Scroll handler for navbar
-    let lastScroll = 0;
-    
-    function handleNavbarScroll() {
-        const currentScroll = window.pageYOffset;
-        
-        if (currentScroll > 100) {
-            navbar.classList.add('scrolled');
-        } else {
-            navbar.classList.remove('scrolled');
-        }
-        
-        lastScroll = currentScroll;
-    }
+        <dl class="facts" data-reveal>
+          <div><dt>Entry</dt><dd>33</dd></div>
+          <div><dt>Race days</dt><dd>24-26 July 2026</dd></div>
+          <div class="wide"><dt>Venue</dt><dd>Gunsan Saemangeum Automobile Racing Circuit</dd></div>
+          <div><dt>Course</dt><dd>1.2 km</dd></div>
+          <div><dt>Prep base</dt><dd>Kunsan National University</dd></div>
+        </dl>
 
-    // Mobile navigation toggle
-    function toggleMobileNav() {
-        navToggle.classList.toggle('active');
-        navMenu.classList.toggle('active');
-        document.body.style.overflow = navMenu.classList.contains('active') ? 'hidden' : '';
-    }
+        <div class="collage">
+          <figure class="c1" data-reveal>
+            <a href="assets/img/departure-l.webp" data-lightbox><img src="assets/img/departure-s.webp" srcset="assets/img/departure-s.webp 800w, assets/img/departure-l.webp 1600w" sizes="(min-width: 900px) 56vw, 100vw" width="800" height="602" alt="The Team Jatayu squad holding the Indian flag at Delhi airport before leaving for Korea." loading="lazy" decoding="async"></a>
+            <figcaption>Departure day, New Delhi.</figcaption>
+          </figure>
+          <figure class="c2" data-reveal style="--i:1">
+            <a href="assets/img/crate-l.webp" data-lightbox><img src="assets/img/crate-s.webp" srcset="assets/img/crate-s.webp 800w, assets/img/crate-l.webp 1600w" sizes="(min-width: 900px) 38vw, 100vw" width="800" height="451" alt="Team members unloading the vehicle crate from a truck in Gunsan at sunset." loading="lazy" decoding="async"></a>
+            <figcaption>Our vehicle crate arrives in Gunsan.</figcaption>
+          </figure>
+          <figure class="c3" data-reveal>
+            <a href="assets/img/sztu-l.webp" data-lightbox><img src="assets/img/sztu-s.webp" srcset="assets/img/sztu-s.webp 800w, assets/img/sztu-l.webp 1600w" sizes="(min-width: 900px) 38vw, 100vw" width="800" height="600" alt="Team Jatayu with SZTU Racing from China in the paddock." loading="lazy" decoding="async"></a>
+            <figcaption>With SZTU Racing from China.</figcaption>
+          </figure>
+          <figure class="c4" data-reveal style="--i:1">
+            <a href="assets/img/chairman-l.webp" data-lightbox><img src="assets/img/chairman-s.webp" srcset="assets/img/chairman-s.webp 800w, assets/img/chairman-l.webp 1600w" sizes="(min-width: 900px) 56vw, 100vw" width="800" height="600" alt="Team Jatayu with the KSAE chairman outside the venue in Gunsan." loading="lazy" decoding="async"></a>
+            <figcaption>With the KSAE chairman in Gunsan.</figcaption>
+          </figure>
+        </div>
 
-    // Close mobile nav on link click
-    function closeMobileNav() {
-        navToggle.classList.remove('active');
-        navMenu.classList.remove('active');
-        document.body.style.overflow = '';
-    }
+        <figure class="ksae" data-reveal>
+          <div class="ksae-quote">
+            <blockquote>
+              <p>&ldquo;Your dedication, passion, and international contribution have truly enriched our event and inspired all participants.&rdquo;</p>
+            </blockquote>
+            <p class="ksae-cite">Jang-woo Park<span>Chairman of the Organizing Committee, KSAE Baja Student Korea 2026</span></p>
+          </div>
+          <a class="ksae-photo" href="assets/img/certificate-l.webp" data-lightbox data-caption="KSAE Certificate of Appreciation, 26 July 2026.">
+            <img src="assets/img/certificate-s.webp" srcset="assets/img/certificate-s.webp 800w, assets/img/certificate-l.webp 1600w" sizes="(min-width: 900px) 24vw, 100vw" width="800" height="1067" alt="KSAE Certificate of Appreciation presented to Team Jatayu of Maharaja Agrasen Institute of Technology, dated 26 July 2026." loading="lazy" decoding="async">
+          </a>
+        </figure>
 
-    if (navToggle) {
-        navToggle.addEventListener('click', toggleMobileNav);
-    }
+        <div class="squad" data-reveal>
+          <h3 class="h3">The Korea squad</h3>
+          <p class="squad-lead">Team leader <strong>Raghav Gupta</strong>. Faculty advisor <strong>Rakesh Chander Saini</strong>.</p>
+          <ul class="roster">
+            <li>Manvi Gupta</li>
+            <li>Kunal Rajput</li>
+            <li>Harsh Raj Singh</li>
+            <li>Vaibhav Kumar</li>
+            <li>Chinmay Popli</li>
+            <li>Jayant Chauhan</li>
+            <li>Arman Sawhney</li>
+            <li>Harsh Garg</li>
+            <li>Bhavya Garg</li>
+            <li>Kanika Ahlawat</li>
+            <li>Piyush Dewanda</li>
+            <li>Lakshya Chawla</li>
+            <li>Rishab Aditya</li>
+            <li>Yash Bansal</li>
+            <li>Aeshna Goyal</li>
+            <li>Bhanu Pratap Singh</li>
+            <li>Ronak Singh</li>
+            <li>Gaurav Singla</li>
+            <li>Aditya Goel</li>
+            <li>Raghav Menroy</li>
+          </ul>
+          <p class="note">Names as listed in the official Baja Student Korea 2026 entry book.</p>
+        </div>
 
-    if (navMenu) {
-        navMenu.querySelectorAll('.nav-link').forEach(link => {
-            link.addEventListener('click', closeMobileNav);
-        });
-    }
+        <p class="world-usa" data-reveal><strong>Before Korea:</strong> in 2018 the team represented India at Baja SAE International in the USA.</p>
+      </div>
+    </section>
 
-    /* ========================================
-       Scroll Animations
-       ======================================== */
-    
-    const observerOptions = {
-        root: null,
-        rootMargin: '0px 0px -100px 0px',
-        threshold: 0.1
-    };
+    <section class="section now" id="now" aria-labelledby="now-title">
+      <div class="container">
+        <p class="eyebrow" data-reveal>Season 2027</p>
+        <h2 class="h2" id="now-title" data-reveal>The 2027 build <span class="tone">starts now.</span></h2>
+        <ol class="phases" data-reveal aria-label="Season 2027 progress">
+          <li class="is-done"><strong>Recruitment</strong><span>Complete</span></li>
+          <li class="is-now" aria-current="step"><strong>Design</strong><span>Under way</span></li>
+          <li><strong>Manufacturing</strong></li>
+          <li><strong>Testing</strong></li>
+          <li><strong>Competition</strong></li>
+        </ol>
+        <div class="intake" data-reveal>
+          <p class="intake-total"><span>29</span> new engineers across five departments.</p>
+          <ul class="intake-list">
+            <li><b>08</b>Powertrain</li>
+            <li><b>08</b>Vehicle dynamics</li>
+            <li><b>07</b>Design</li>
+            <li><b>04</b>Braking</li>
+            <li><b>02</b>Electrical &amp; electronics</li>
+          </ul>
+        </div>
+      </div>
+    </section>
 
-    const observerCallback = (entries, observer) => {
-        entries.forEach((entry, index) => {
-            if (entry.isIntersecting) {
-                // Add staggered delay based on index within viewport
-                setTimeout(() => {
-                    entry.target.classList.add('visible');
-                }, index * 50);
-                observer.unobserve(entry.target);
-            }
-        });
-    };
+    <section class="section legacy" id="legacy" aria-labelledby="legacy-title">
+      <div class="container">
+        <h2 class="h2" id="legacy-title" data-reveal>The class of 2026 <span class="tone">signs off.</span></h2>
+        <p class="section-lead" data-reveal>Five seniors who led Season 2026. Every Jatayu car is built on the batches that came before it.</p>
+        <ul class="seniors">
+          <li data-reveal>
+            <h3>Harsh Raj Singh</h3>
+            <p class="roles">Captain<br>Design lead<br>Statics lead</p>
+            <p class="line">The drawing is finished. The build goes on.</p>
+          </li>
+          <li data-reveal style="--i:1">
+            <h3>Mohit Joshi</h3>
+            <p class="roles">Vice captain<br>Suspension lead<br>Sales lead</p>
+            <p class="line">The track ends. The steadiness travels.</p>
+          </li>
+          <li data-reveal style="--i:2">
+            <h3>Harsh Garg</h3>
+            <p class="roles">Team manager<br>Braking lead<br>Sponsorship lead</p>
+            <p class="line">The pit wall goes quiet. The standard stays.</p>
+          </li>
+          <li data-reveal style="--i:3">
+            <h3>Gaurav Singla</h3>
+            <p class="roles">Driver<br>Powertrain lead</p>
+            <p class="line">The throttle closes. The drive doesn't.</p>
+          </li>
+          <li data-reveal style="--i:4">
+            <h3>Yogesh Gupta</h3>
+            <p class="roles">Welder<br>Steering lead<br>Treasurer</p>
+            <p class="line">The torch goes cold. The joints hold.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
 
-    const scrollObserver = new IntersectionObserver(observerCallback, observerOptions);
+    <section class="section partners" id="sponsors" aria-labelledby="partners-title">
+      <div class="container">
+        <h2 class="h2" id="partners-title" data-reveal>Built with <span class="tone">our partners.</span></h2>
+        <div class="title-partner" data-reveal>
+          <p class="tp-label">Title partner</p>
+          <img src="assets/partners/restless.webp" width="560" height="140" alt="Restless">
+        </div>
+        <ul class="logo-grid">
+          <li data-reveal><img class="tall" src="assets/partners/torus-robotics.webp" width="193" height="240" alt="Torus Robotics" loading="lazy"></li>
+          <li data-reveal style="--i:1"><img src="assets/partners/castrol.webp" width="560" height="132" alt="Castrol" loading="lazy"></li>
+          <li data-reveal style="--i:2"><img src="assets/partners/mitutoyo.webp" width="560" height="145" alt="Mitutoyo" loading="lazy"></li>
+          <li data-reveal><img src="assets/partners/delhivery.webp" width="560" height="89" alt="Delhivery" loading="lazy"></li>
+          <li data-reveal style="--i:1"><img src="assets/partners/ems.webp" width="156" height="71" alt="EMS" loading="lazy"></li>
+          <li data-reveal style="--i:2"><img src="assets/partners/kaloti.webp" width="560" height="235" alt="Kaloti Group of Companies" loading="lazy"></li>
+          <li data-reveal><img class="tall" src="assets/partners/rs-bearings.webp" width="240" height="240" alt="R.S. Bearings Co." loading="lazy"></li>
+          <li data-reveal style="--i:1"><img class="tall" src="assets/partners/tsm.webp" width="198" height="240" alt="TSM" loading="lazy"></li>
+          <li data-reveal style="--i:2"><img class="tall" src="assets/partners/ssre.webp" width="211" height="240" alt="Shaheed Sumeet Roy Enterprises" loading="lazy"></li>
+        </ul>
+        <p class="also" data-reveal>Also on the TJ26 sponsor panel: Bhagwati Exim, Indocal and Likraft.</p>
+        <div class="partner-cta" data-reveal>
+          <h3 class="h2">Put your name <span class="tone">on the 2027 car.</span></h3>
+          <div>
+            <ul class="benefits">
+              <li>Your brand on the car, the team kit and our channels.</li>
+              <li>R&amp;D collaboration with student engineers.</li>
+              <li>An early look at graduating engineering talent.</li>
+              <li>Reach beyond India: partner logos travelled to Korea on Entry 33.</li>
+            </ul>
+            <a class="btn" href="mailto:teamjatayumait@gmail.com?subject=Partnership%20with%20Team%20Jatayu">Partner with us <span class="arr" aria-hidden="true">&rarr;</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
 
-    animatedElements.forEach(el => {
-        scrollObserver.observe(el);
-    });
+    <section class="section gallery" id="gallery" aria-labelledby="gallery-title">
+      <div class="container">
+        <h2 class="h2" id="gallery-title" data-reveal>Gallery</h2>
+        <p class="section-lead" data-reveal>Baja Student Korea, July 2026. Select a photo to see it full size.</p>
+        <div class="masonry">
+          <figure data-reveal><a href="assets/img/wing-l.webp" data-lightbox><img src="assets/img/wing-s.webp" width="800" height="1067" alt="View from the plane window over the clouds at dusk, on the way to Korea." loading="lazy" decoding="async"></a><figcaption>Somewhere between New Delhi and Incheon.</figcaption></figure>
+          <figure data-reveal><a href="assets/img/prep-frame-l.webp" data-lightbox><img src="assets/img/prep-frame-s.webp" width="800" height="1067" alt="Team members working on the car's frame at the preparation base." loading="lazy" decoding="async"></a><figcaption>Rebuilding at the preparation base.</figcaption></figure>
+          <figure data-reveal><a href="assets/img/battery-check-l.webp" data-lightbox><img src="assets/img/battery-check-s.webp" width="800" height="600" alt="Team members and an official inspecting the battery pack under the press tent." loading="lazy" decoding="async"></a><figcaption>Battery and electrical checks.</figcaption></figure>
+          <figure data-reveal><a href="assets/img/inspection-l.webp" data-lightbox><img src="assets/img/inspection-s.webp" width="800" height="1066" alt="An official checks paperwork while the crew prepares the car for inspection." loading="lazy" decoding="async"></a><figcaption>Technical inspection, Entry 33.</figcaption></figure>
+          <figure data-reveal><a href="assets/img/on-scales-l.webp" data-lightbox><img src="assets/img/on-scales-s.webp" width="800" height="1067" alt="Entry 33 on the weighing scales under the inspection tent." loading="lazy" decoding="async"></a><figcaption>On the scales.</figcaption></figure>
+          <figure data-reveal><a href="assets/img/on-camera-l.webp" data-lightbox><img src="assets/img/on-camera-s.webp" width="800" height="448" alt="Team members being interviewed on camera in the paddock." loading="lazy" decoding="async"></a><figcaption>On camera in the paddock.</figcaption></figure>
+          <figure data-reveal><a href="assets/img/strapped-in-l.webp" data-lightbox><img src="assets/img/strapped-in-s.webp" width="800" height="1066" alt="The driver, in helmet, strapped into the car's seat." loading="lazy" decoding="async"></a><figcaption>Driver strapped in.</figcaption></figure>
+          <figure data-reveal><a href="assets/img/race-day-l.webp" data-lightbox><img src="assets/img/race-day-s.webp" width="800" height="1067" alt="Crew pushing Entry 33 through the paddock on race day." loading="lazy" decoding="async"></a><figcaption>Race day at Saemangeum.</figcaption></figure>
+          <figure data-reveal><a href="assets/img/stage-l.webp" data-lightbox><img src="assets/img/stage-s.webp" width="800" height="450" alt="Team Jatayu members on stage at the Baja Student Korea 2026 ceremony." loading="lazy" decoding="async"></a><figcaption>On stage for the KSAE certificate.</figcaption></figure>
+          <figure data-reveal><a href="assets/img/repair-tent-l.webp" data-lightbox><img src="assets/img/repair-tent-s.webp" width="800" height="1067" alt="Crew working on the car under the repair tent." loading="lazy" decoding="async"></a><figcaption>Under the repair tent.</figcaption></figure>
+          <figure data-reveal><a href="assets/img/plate-33-l.webp" data-lightbox><img src="assets/img/plate-33-s.webp" width="800" height="1067" alt="A crew member holds the Baja Student Korea 2026 race plate number 33." loading="lazy" decoding="async"></a><figcaption>Plate 33.</figcaption></figure>
+          <figure data-reveal><a href="assets/img/golden-hour-l.webp" data-lightbox><img src="assets/img/golden-hour-s.webp" width="800" height="1067" alt="Team members walking across the paddock at golden hour." loading="lazy" decoding="async"></a><figcaption>Golden hour in Gunsan.</figcaption></figure>
+        </div>
+        <div class="gallery-foot" data-reveal>
+          <p>Press and media: high-resolution photos and team information are available on request.</p>
+          <div class="gallery-links">
+            <a class="btn btn--ghost" href="mailto:teamjatayumait@gmail.com?subject=Media%20request">Request media kit <span class="arr" aria-hidden="true">&rarr;</span></a>
+            <a class="btn btn--ghost" href="https://www.instagram.com/teamjatayu/" target="_blank" rel="noopener">Follow @teamjatayu <span class="arr" aria-hidden="true">&nearr;</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
 
-    /* ========================================
-       Parallax Effect
-       ======================================== */
-    
-    function handleParallax() {
-        const scrolled = window.pageYOffset;
-        
-        parallaxLayers.forEach(layer => {
-            const speed = parseFloat(layer.dataset.speed) || 0.5;
-            const yPos = -(scrolled * speed);
-            layer.style.transform = `translate3d(0, ${yPos}px, 0)`;
-        });
-    }
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <h2 class="h2" id="contact-title" data-reveal>Talk to <span class="tone">the team.</span></h2>
+          <a class="contact-mail" href="mailto:teamjatayumait@gmail.com" data-reveal>teamjatayumait@gmail.com</a>
+          <dl class="contact-list" data-reveal>
+            <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/teamjatayu/" target="_blank" rel="noopener">@teamjatayu</a></dd></div>
+            <div><dt>Find us</dt><dd>Maharaja Agrasen Institute of Technology<br>PSP Area, Plot No. 1, Sector 22, Rohini<br>Delhi 110086<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Maharaja+Agrasen+Institute+of+Technology+Rohini+Delhi" target="_blank" rel="noopener">Open in Google Maps</a></dd></div>
+            <div><dt>Join the team</dt><dd>MAIT student? Recruitment opens once a year. Watch our Instagram for the next call.</dd></div>
+          </dl>
+        </div>
+        <form class="contact-form" novalidate data-reveal style="--i:1">
+          <div class="field">
+            <label for="f-name">Name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="f-name-err" data-error="Please enter your name.">
+            <p class="field-err" id="f-name-err"></p>
+          </div>
+          <div class="field">
+            <label for="f-email">Email</label>
+            <input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="f-email-err" data-error="Please enter a valid email address.">
+            <p class="field-err" id="f-email-err"></p>
+          </div>
+          <div class="field">
+            <label for="f-topic">Topic</label>
+            <select id="f-topic" name="topic">
+              <option>Sponsorship</option>
+              <option>Technical partnership</option>
+              <option>Media</option>
+              <option>Joining the team</option>
+              <option>Something else</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-message">Message</label>
+            <textarea id="f-message" name="message" rows="5" required aria-describedby="f-message-err" data-error="Please write a short message."></textarea>
+            <p class="field-err" id="f-message-err"></p>
+          </div>
+          <button class="btn" type="submit">Send message <span class="arr" aria-hidden="true">&rarr;</span></button>
+          <p class="form-status" role="status"></p>
+          <p class="form-help">Sending opens your email app with the message filled in.</p>
+        </form>
+      </div>
+    </section>
+  </main>
 
-    /* ========================================
-       Counter Animation
-       ======================================== */
-    
-    function animateCounter(element) {
-        const target = parseInt(element.dataset.count, 10);
-        const duration = 2000;
-        const step = target / (duration / 16);
-        let current = 0;
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="assets/brand/jatayu-mark.webp" width="213" height="256" alt="" loading="lazy">
+          <p>The official SAEINDIA Collegiate Club team of Maharaja Agrasen Institute of Technology, New Delhi.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Footer">
+          <ul>
+            <li><a href="#about">Story</a></li>
+            <li><a href="#vehicle">Machine</a></li>
+            <li><a href="#team">Team</a></li>
+            <li><a href="#results">Results</a></li>
+            <li><a href="#world">World stage</a></li>
+            <li><a href="#now">Season 2027</a></li>
+            <li><a href="#legacy">Legacy</a></li>
+            <li><a href="#sponsors">Partners</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="https://www.instagram.com/teamjatayu/" target="_blank" rel="noopener">Instagram</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="footer-word" aria-hidden="true">Team Jatayu</p>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Team Jatayu, MAIT New Delhi</p>
+        <p>Thrive till the end.</p>
+      </div>
+    </div>
+  </footer>
 
-        function update() {
-            current += step;
-            if (current < target) {
-                element.textContent = Math.floor(current);
-                requestAnimationFrame(update);
-            } else {
-                element.textContent = target;
-            }
-        }
-
-        update();
-    }
-
-    // Observer for counter animations
-    const counterObserver = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                animateCounter(entry.target);
-                counterObserver.unobserve(entry.target);
-            }
-        });
-    }, { threshold: 0.5 });
-
-    statNumbers.forEach(num => {
-        counterObserver.observe(num);
-    });
-
-    /* ========================================
-       Smooth Scroll
-       ======================================== */
-    
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-        anchor.addEventListener('click', function(e) {
-            const targetId = this.getAttribute('href');
-            if (targetId === '#') return;
-            
-            const targetElement = document.querySelector(targetId);
-            if (targetElement) {
-                e.preventDefault();
-                const navHeight = navbar ? navbar.offsetHeight : 0;
-                const targetPosition = targetElement.offsetTop - navHeight;
-                
-                window.scrollTo({
-                    top: targetPosition,
-                    behavior: 'smooth'
-                });
-            }
-        });
-    });
-
-    /* ========================================
-       Contact Form Validation
-       ======================================== */
-    
-    function validateEmail(email) {
-        const re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-        return re.test(email);
-    }
-
-    function showError(inputId, message) {
-        const errorEl = document.getElementById(`${inputId}-error`);
-        if (errorEl) {
-            errorEl.textContent = message;
-        }
-    }
-
-    function clearError(inputId) {
-        const errorEl = document.getElementById(`${inputId}-error`);
-        if (errorEl) {
-            errorEl.textContent = '';
-        }
-    }
-
-    function validateForm() {
-        let isValid = true;
-        
-        // Name validation
-        const name = document.getElementById('name');
-        if (name && name.value.trim().length < 2) {
-            showError('name', 'Please enter your full name');
-            isValid = false;
-        } else {
-            clearError('name');
-        }
-
-        // Email validation
-        const email = document.getElementById('email');
-        if (email && !validateEmail(email.value)) {
-            showError('email', 'Please enter a valid email address');
-            isValid = false;
-        } else {
-            clearError('email');
-        }
-
-        // Subject validation
-        const subject = document.getElementById('subject');
-        if (subject && !subject.value) {
-            showError('subject', 'Please select a subject');
-            isValid = false;
-        } else {
-            clearError('subject');
-        }
-
-        // Message validation
-        const message = document.getElementById('message');
-        if (message && message.value.trim().length < 10) {
-            showError('message', 'Please enter a message (minimum 10 characters)');
-            isValid = false;
-        } else {
-            clearError('message');
-        }
-
-        return isValid;
-    }
-
-    if (contactForm) {
-        contactForm.addEventListener('submit', function(e) {
-            e.preventDefault();
-            
-            if (validateForm()) {
-                // Simulate form submission
-                const submitBtn = contactForm.querySelector('button[type="submit"]');
-                const originalText = submitBtn.innerHTML;
-                submitBtn.innerHTML = '<span>Sending...</span>';
-                submitBtn.disabled = true;
-
-                setTimeout(() => {
-                    contactForm.style.display = 'none';
-                    if (formSuccess) {
-                        formSuccess.classList.add('active');
-                    }
-                }, 1500);
-            }
-        });
-
-        // Real-time validation
-        contactForm.querySelectorAll('input, select, textarea').forEach(input => {
-            input.addEventListener('blur', function() {
-                validateForm();
-            });
-        });
-    }
-
-    /* ========================================
-       Gallery Filtering
-       ======================================== */
-    
-    function filterGallery(category) {
-        galleryItems.forEach(item => {
-            const itemCategory = item.dataset.category;
-            
-            if (category === 'all' || itemCategory === category) {
-                item.style.display = 'block';
-                setTimeout(() => {
-                    item.style.opacity = '1';
-                    item.style.transform = 'scale(1)';
-                }, 50);
-            } else {
-                item.style.opacity = '0';
-                item.style.transform = 'scale(0.8)';
-                setTimeout(() => {
-                    item.style.display = 'none';
-                }, 300);
-            }
-        });
-    }
-
-    /* ========================================
-       Team Page - Division Filtering
-       ======================================== */
-    
-    const divisionBlocks = document.querySelectorAll('.division-team-block');
-    const memberCards = document.querySelectorAll('.member-card');
-    
-    function filterTeamMembers(division) {
-        if (division === 'all') {
-            // Show all division blocks and members
-            divisionBlocks.forEach(block => {
-                block.style.display = 'block';
-                setTimeout(() => {
-                    block.style.opacity = '1';
-                }, 50);
-            });
-            memberCards.forEach(card => {
-                card.classList.remove('hidden');
-            });
-        } else {
-            // Filter by division
-            divisionBlocks.forEach(block => {
-                const blockDivision = block.dataset.division;
-                if (blockDivision === division) {
-                    block.style.display = 'block';
-                    setTimeout(() => {
-                        block.style.opacity = '1';
-                    }, 50);
-                } else {
-                    block.style.opacity = '0';
-                    setTimeout(() => {
-                        block.style.display = 'none';
-                    }, 300);
-                }
-            });
-        }
-    }
-
-    filterBtns.forEach(btn => {
-        btn.addEventListener('click', function() {
-            filterBtns.forEach(b => b.classList.remove('active'));
-            this.classList.add('active');
-            
-            const filter = this.dataset.filter;
-            
-            // Check if we're on gallery or team page
-            if (galleryItems.length > 0) {
-                filterGallery(filter);
-            } else if (divisionBlocks.length > 0) {
-                filterTeamMembers(filter);
-            }
-        });
-    });
-
-    /* ========================================
-       Hover Effects
-       ======================================== */
-    
-    // Magnetic button effect
-    document.querySelectorAll('.btn-primary').forEach(btn => {
-        btn.addEventListener('mousemove', function(e) {
-            const rect = this.getBoundingClientRect();
-            const x = e.clientX - rect.left - rect.width / 2;
-            const y = e.clientY - rect.top - rect.height / 2;
-            
-            this.style.transform = `translate(${x * 0.1}px, ${y * 0.1}px)`;
-        });
-
-        btn.addEventListener('mouseleave', function() {
-            this.style.transform = '';
-        });
-    });
-
-    /* ========================================
-       Card Tilt Effect
-       ======================================== */
-    
-    document.querySelectorAll('.spec-card, .collab-card').forEach(card => {
-        card.addEventListener('mousemove', function(e) {
-            const rect = this.getBoundingClientRect();
-            const x = e.clientX - rect.left;
-            const y = e.clientY - rect.top;
-            
-            const centerX = rect.width / 2;
-            const centerY = rect.height / 2;
-            
-            const rotateX = (y - centerY) / 20;
-            const rotateY = (centerX - x) / 20;
-            
-            this.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateX(4px)`;
-        });
-
-        card.addEventListener('mouseleave', function() {
-            this.style.transform = '';
-        });
-    });
-
-    /* ========================================
-       Page Transitions
-       ======================================== */
-    
-    // Fade in on page load
-    document.addEventListener('DOMContentLoaded', function() {
-        document.body.classList.add('loaded');
-        
-        // Trigger initial animations for elements in viewport
-        setTimeout(() => {
-            animatedElements.forEach(el => {
-                const rect = el.getBoundingClientRect();
-                if (rect.top < window.innerHeight) {
-                    el.classList.add('visible');
-                }
-            });
-        }, 100);
-    });
-
-    /* ========================================
-       Scroll Event Listener
-       ======================================== */
-    
-    let ticking = false;
-
-    function onScroll() {
-        if (!ticking) {
-            window.requestAnimationFrame(function() {
-                handleNavbarScroll();
-                handleParallax();
-                ticking = false;
-            });
-            ticking = true;
-        }
-    }
-
-    window.addEventListener('scroll', onScroll, { passive: true });
-
-    /* ========================================
-       Resize Handler
-       ======================================== */
-    
-    let resizeTimeout;
-
-    window.addEventListener('resize', function() {
-        clearTimeout(resizeTimeout);
-        resizeTimeout = setTimeout(function() {
-            // Close mobile nav on resize to desktop
-            if (window.innerWidth > 968) {
-                closeMobileNav();
-            }
-        }, 250);
-    });
-
-    /* ========================================
-       Keyboard Navigation
-       ======================================== */
-    
-    document.addEventListener('keydown', function(e) {
-        // Escape key closes mobile nav
-        if (e.key === 'Escape' && navMenu && navMenu.classList.contains('active')) {
-            closeMobileNav();
-        }
-    });
-
-    /* ========================================
-       Preload Critical Assets
-       ======================================== */
-    
-    // Preload any critical images when they come into view
-    if ('IntersectionObserver' in window) {
-        const imageObserver = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    const img = entry.target;
-                    if (img.dataset.src) {
-                        img.src = img.dataset.src;
-                        img.removeAttribute('data-src');
-                    }
-                    imageObserver.unobserve(img);
-                }
-            });
-        });
-
-        document.querySelectorAll('img[data-src]').forEach(img => {
-            imageObserver.observe(img);
-        });
-    }
-
-    /* ========================================
-       Performance: Reduce motion for users who prefer it
-       ======================================== */
-    
-    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-    
-    if (prefersReducedMotion.matches) {
-        // Disable parallax and complex animations
-        parallaxLayers.forEach(layer => {
-            layer.style.transform = 'none';
-        });
-        
-        animatedElements.forEach(el => {
-            el.style.transition = 'none';
-            el.classList.add('visible');
-        });
-    }
-
-    /* ========================================
-       Console Easter Egg
-       ======================================== */
-    
-    console.log(`
-    ████████╗███████╗ █████╗ ███╗   ███╗
-    ╚══██╔══╝██╔════╝██╔══██╗████╗ ████║
-       ██║   █████╗  ███████║██╔████╔██║
-       ██║   ██╔══╝  ██╔══██║██║╚██╔╝██║
-       ██║   ███████╗██║  ██║██║ ╚═╝ ██║
-       ╚═╝   ╚══════╝╚═╝  ╚═╝╚═╝     ╚═╝
-           ██╗ █████╗ ████████╗ █████╗ ██╗   ██╗██╗   ██╗
-           ██║██╔══██╗╚══██╔══╝██╔══██╗╚██╗ ██╔╝██║   ██║
-           ██║███████║   ██║   ███████║ ╚████╔╝ ██║   ██║
-      ██   ██║██╔══██║   ██║   ██╔══██║  ╚██╔╝  ██║   ██║
-      ╚█████╔╝██║  ██║   ██║   ██║  ██║   ██║   ╚██████╔╝
-       ╚════╝ ╚═╝  ╚═╝   ╚═╝   ╚═╝  ╚═╝   ╚═╝    ╚═════╝ 
-    
-    🏎️ Engineered for Victory
-    🔧 Built with passion
-    
-    Interested in joining our team? Visit our website!
-    `);
-
-})();
-
-</script>
-
-</section>
-
+  <dialog class="lightbox" aria-label="Photo viewer">
+    <button class="icon-btn lb-close" type="button" aria-label="Close photo viewer">&times;</button>
+    <button class="icon-btn lb-prev" type="button" aria-label="Previous photo">&larr;</button>
+    <figure>
+      <img alt="">
+      <figcaption></figcaption>
+    </figure>
+    <button class="icon-btn lb-next" type="button" aria-label="Next photo">&rarr;</button>
+  </dialog>
 </body>
 </html>
