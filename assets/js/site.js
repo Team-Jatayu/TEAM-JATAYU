@@ -88,9 +88,9 @@
   // Contact form: validate, then open an email draft to the team.
   // ponytail: mailto needs no backend; swap for a form service if the team wants submissions without an email app.
   const form = d.querySelector(".contact-form");
-  const status = form.querySelector(".form-status");
-  form.addEventListener("submit", (e) => {
+  if (form) form.addEventListener("submit", (e) => {
     e.preventDefault();
+    const status = form.querySelector(".form-status");
     let firstBad = null;
     form.querySelectorAll("[required]").forEach((field) => {
       const bad = !field.value.trim() || !field.checkValidity();

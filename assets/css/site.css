@@ -187,7 +187,7 @@ figcaption { margin-top: .8rem; font: 400 .78rem/1.45 var(--mono); letter-spacin
 }
 /* Phones: photo fills the top of the screen and fades to ink behind the text. */
 .hero-media { position: absolute; inset: 0 0 auto; height: 72%; z-index: -1; }
-.hero-media img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 62%; }
+.hero-media img { width: 100%; height: 100%; object-fit: cover; object-position: 38% 55%; }
 .hero-media::after {
   content: ""; position: absolute; inset: 0;
   background: linear-gradient(180deg, rgb(11 11 12 / .55) 0%, rgb(11 11 12 / 0) 16%, rgb(11 11 12 / .1) 40%, rgb(11 11 12 / .82) 66%, var(--ink) 92%);
@@ -525,6 +525,7 @@ figcaption { margin-top: .8rem; font: 400 .78rem/1.45 var(--mono); letter-spacin
 .logo-grid li { display: grid; place-items: center; aspect-ratio: 3 / 2; padding: 1rem; background: var(--tile); }
 .logo-grid img { width: auto; max-width: 78%; max-height: clamp(2.6rem, 7vw, 5rem); transition: transform .4s var(--ease); }
 .logo-grid .tall { max-height: clamp(3.6rem, 9vw, 7rem); }
+@media (min-width: 900px) { .logo-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
 .logo-grid li:hover img { transform: scale(1.05); }
 .also { margin-top: 1.5rem; color: var(--chalk-2); }
 .partner-cta { display: grid; gap: 2rem; margin-top: clamp(4rem, 8vw, 6rem); padding-top: clamp(2.5rem, 5vw, 3.5rem); border-top: 1px solid var(--line); }
@@ -618,6 +619,106 @@ figcaption { margin-top: .8rem; font: 400 .78rem/1.45 var(--mono); letter-spacin
 .lightbox img { width: auto; max-width: min(100%, 1200px); max-height: calc(100dvh - 10rem); object-fit: contain; }
 .lightbox figcaption { margin: 0; text-align: center; }
 .lb-close { position: absolute; top: 1rem; right: 1rem; }
+
+/* ---------- Seasons page (z-index: year index 40, under the header's 50) ---------- */
+.page-hero { position: relative; isolation: isolate; overflow: hidden; display: flex; align-items: flex-end; min-height: min(78vh, 720px); }
+.page-hero-media { position: absolute; inset: 0; z-index: -1; }
+.page-hero-media img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 45%; }
+.page-hero-media::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgb(11 11 12 / .7), rgb(11 11 12 / .45) 40%, rgb(11 11 12 / .92) 78%, var(--ink)); }
+.page-hero-inner { padding-top: calc(var(--header) + 3rem); padding-bottom: clamp(2.5rem, 6vh, 4rem); }
+.page-title { font: 800 clamp(3.4rem, 10vw, 9rem)/.86 var(--display); text-transform: uppercase; }
+.page-title span { display: block; color: var(--orange); }
+.title-cards { display: grid; gap: 1rem; margin-top: clamp(2rem, 4vw, 3rem); }
+.title-card { display: grid; background: var(--ink-2); border: 1px solid var(--line); }
+.title-photo { display: block; overflow: hidden; cursor: zoom-in; }
+.title-photo img { width: 100%; height: 100%; aspect-ratio: 16 / 9; object-fit: cover; transition: transform .8s var(--ease); }
+.title-photo:hover img { transform: scale(1.04); }
+.title-body { display: grid; gap: .5rem; align-content: start; padding: 1.5rem; }
+.title-body p:last-child { color: var(--chalk-2); }
+.title-result { font: 700 1.1rem/1.2 var(--display); letter-spacing: .03em; text-transform: uppercase; color: var(--orange); }
+@media (min-width: 900px) {
+  .title-cards { grid-template-columns: 1fr 1fr; }
+  .title-card--lead { grid-column: 1 / -1; grid-template-columns: 1.6fr 1fr; align-items: center; }
+}
+.wins-grid { display: grid; gap: 2.5rem; margin-top: clamp(3rem, 6vw, 4rem); }
+@media (min-width: 900px) { .wins-grid { grid-template-columns: 1.4fr 1fr; } }
+.win-tiles { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; margin-top: 1.25rem; background: var(--line); border: 1px solid var(--line); }
+.win-tiles li { display: grid; gap: .45rem; align-content: start; padding: 1.2rem 1.1rem; background: var(--ink); }
+.win-tiles b { font: 800 1.35rem/1 var(--display); text-transform: uppercase; }
+@media (min-width: 700px) { .win-tiles { grid-template-columns: repeat(3, 1fr); } }
+.w-year { font: 500 .72rem/1.3 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--orange); }
+.honour-list { margin-top: 1.25rem; border-top: 1px solid var(--line); }
+.honour-list li { display: grid; grid-template-columns: 4rem 1fr; gap: 1rem; align-items: baseline; padding: .9rem 0; border-bottom: 1px solid var(--line); color: var(--chalk-2); }
+.honour-list b { display: block; font: 700 1.15rem/1.15 var(--display); text-transform: uppercase; color: var(--chalk); }
+.honour-gap { margin-top: 2.5rem; }
+.year-index { position: sticky; top: var(--header); z-index: 40; background: rgb(11 11 12 / .9); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-block: 1px solid var(--line); }
+.year-index ol { display: flex; gap: .25rem; max-width: var(--max); margin-inline: auto; padding: .55rem var(--pad); overflow-x: auto; scrollbar-width: none; }
+.year-index a { display: block; padding: .45rem .65rem; border: 1px solid transparent; font: 600 1rem/1 var(--display); letter-spacing: .06em; text-decoration: none; color: var(--chalk-2); }
+.year-index a:hover { border-color: var(--line-2); color: var(--chalk); }
+.year-index a.is-title { color: var(--orange); }
+.season { padding-block: clamp(3rem, 6vw, 5rem); border-top: 1px solid var(--line); scroll-margin-top: calc(var(--header) + 3.5rem); }
+.season:first-child { border-top: 0; }
+.season-head { display: grid; gap: .75rem 2rem; align-items: end; margin-bottom: 2rem; }
+.season-year { font: 800 clamp(4.5rem, 12vw, 9rem)/.8 var(--display); color: transparent; -webkit-text-stroke: 1.5px var(--chalk-3); }
+.season.is-title .season-year { color: var(--orange); -webkit-text-stroke: 0; }
+.season-title { font: 800 clamp(1.8rem, 3.6vw, 3rem)/.95 var(--display); text-transform: uppercase; text-wrap: balance; }
+.season-sub { max-width: 60ch; margin-top: .6rem; color: var(--chalk-2); }
+@media (min-width: 900px) { .season-head { grid-template-columns: auto 1fr; } }
+.season-body { display: grid; gap: 2rem; align-items: start; }
+@media (min-width: 1000px) { .season-body.has-photos { grid-template-columns: 1fr 1.1fr; } }
+.event { padding: 1.25rem 0; border-top: 1px solid var(--line); }
+.event:first-child { padding-top: 0; border-top: 0; }
+.event-name { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; font: 700 1.35rem/1.1 var(--display); text-transform: uppercase; }
+.event-overall { padding: .4rem .55rem; border: 1px solid var(--line-2); font: 500 .72rem/1 var(--mono); letter-spacing: .1em; color: var(--chalk); }
+.event.is-win .event-overall { background: var(--orange); border-color: var(--orange); color: var(--ink); }
+.event.is-podium .event-overall { border-color: var(--orange); color: var(--orange); }
+.placings { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .9rem; }
+.placings li { display: inline-flex; align-items: baseline; gap: .45rem; padding: .5rem .7rem; background: var(--ink-2); border: 1px solid var(--line); font-size: .92rem; color: var(--chalk-2); }
+.placings b { font: 800 1.05rem/1 var(--display); color: var(--chalk); }
+.placings .p1 { border-color: var(--orange); }
+.placings .p1 b { color: var(--orange); }
+.event-note { margin-top: .8rem; color: var(--chalk-2); }
+.event-note a, .past-partners a { color: var(--chalk); text-decoration-color: var(--orange); text-underline-offset: 4px; }
+.season-photos { display: grid; grid-template-columns: repeat(2, 1fr); gap: .6rem; }
+.season-photos.n4 { grid-template-columns: repeat(3, 1fr); }
+.season-photos.n1 { grid-template-columns: 1fr; }
+.season-photos a { display: block; overflow: hidden; cursor: zoom-in; }
+.season-photos a:first-child { grid-column: 1 / -1; }
+.season-photos img { width: 100%; height: 100%; aspect-ratio: 4 / 3; object-fit: cover; transition: transform .8s var(--ease); }
+.season-photos a:first-child img { aspect-ratio: 16 / 9; }
+.season-photos.n1 img { aspect-ratio: auto; }
+.season-photos a:hover img { transform: scale(1.04); }
+.past-partners p { max-width: 70ch; margin-top: 1rem; color: var(--chalk-2); }
+
+.season-watch { margin-top: .9rem; }
+.season-watch a { font: 500 .78rem/1.4 var(--mono); letter-spacing: .06em; text-transform: uppercase; text-decoration: none; color: var(--orange); }
+.season-watch a:hover { text-decoration: underline; }
+.results-foot { margin-top: 1.25rem; }
+.legacy-cta { margin-top: 2rem; }
+
+/* ---------- Films (YouTube links) ---------- */
+.films-title { margin-top: clamp(2rem, 4vw, 3rem); }
+.films { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.25rem; }
+@media (min-width: 900px) { .films { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.film { display: grid; gap: .55rem; align-content: start; text-decoration: none; color: var(--chalk); }
+.film-thumb { position: relative; display: block; overflow: hidden; aspect-ratio: 16 / 9; background: var(--ink-3); }
+.film-thumb img { width: 100%; height: 100%; object-fit: cover; transition: transform .8s var(--ease); }
+.film-thumb::after {
+  content: "\25B6"; position: absolute; left: .7rem; bottom: .7rem;
+  width: 2.3rem; height: 2.3rem; display: grid; place-items: center;
+  background: var(--orange); color: var(--ink); font-size: .85rem;
+  clip-path: polygon(0 0, calc(100% - 8px) 0, 100% 8px, 100% 100%, 0 100%);
+}
+.film:hover .film-thumb img { transform: scale(1.05); }
+.film b { font: 700 1.05rem/1.15 var(--display); letter-spacing: .02em; text-transform: uppercase; }
+.film-meta { font: 400 .74rem/1.4 var(--mono); color: var(--chalk-3); }
+
+/* ---------- War cry ---------- */
+.war-cry { overflow: hidden; padding-block: clamp(4rem, 9vw, 7rem); border-top: 1px solid var(--line); }
+.war-cry-lead { font: 800 italic clamp(1.6rem, 4vw, 3.2rem)/1.05 var(--display); text-transform: uppercase; color: var(--orange); }
+.war-cry-call { margin-top: .4rem; font: 800 clamp(3.4rem, 12.5vw, 11.5rem)/.86 var(--display); letter-spacing: -.01em; text-transform: uppercase; }
+.war-cry-call span { display: block; color: transparent; -webkit-text-stroke: 1px var(--chalk-2); }
+.war-cry-note { margin-top: 1.5rem; font: 400 .78rem/1.5 var(--mono); color: var(--chalk-3); }
 
 /* ---------- Scroll reveal (only when JS is running) ---------- */
 .js [data-reveal] {
